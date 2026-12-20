@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>École Kamu FIS | Mbujimayi</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #263238;
+}
+
+header {
+    background: #073b70;
+    color: white;
+    text-align: center;
+    padding: 28px 10px;
+}
+
+header h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+nav {
+    background: #062746;
+    padding: 15px 5px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+.hero {
+    background: linear-gradient(135deg, #07529a, #1685c9);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.bouton {
+    display: inline-block;
+    background: #ffc107;
+    color: #062746;
+    padding: 13px 25px;
+    margin-top: 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 35px 15px;
+}
+
+.section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+.section h2 {
+    color: #07529a;
+    margin-bottom: 15px;
+}
+
+.section p {
+    line-height: 1.8;
+}
+
+.cartes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.carte {
+    background: #edf5fc;
+    padding: 25px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 220px;
+    text-align: center;
+}
+
+.carte h3 {
+    color: #07529a;
+    margin-bottom: 12px;
+}
+
+/* PRESENTATION DU FORMATEUR */
+
+.formateur {
+    text-align: center;
+}
+
+.formateur img {
+    width: 230px;
+    height: 260px;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 15px;
+    border: 5px solid #07529a;
+    margin: 15px auto;
+}
+
+.formateur h3 {
+    color: #07529a;
+    margin-bottom: 10px;
+}
+
+.formateur p {
+    line-height: 1.8;
+}
+
+footer {
+    background: #062746;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+@media(max-width: 600px) {
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .formateur img {
+        width: 200px;
+        height: 230px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ÉCOLE KAMU FIS</h1>
+    <p>Enseignement primaire et secondaire</p>
+    <p>Excellence - Discipline - Réussite</p>
+</header>
+
+<nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#ecole">Notre école</a>
+    <a href="#primaire">Primaire</a>
+    <a href="#secondaire">Secondaire</a>
+    <a href="#formateur">Formateur</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="accueil">
+    <h2>BIENVENUE À L'ÉCOLE KAMU FIS</h2>
+
+    <p>
+        L'éducation est la clé de l'avenir.
+        Nous préparons une jeunesse instruite,
+        responsable et compétente.
+    </p>
+
+    <a href="#ecole" class="bouton">
+        Découvrir notre école
+    </a>
+</section>
+
+<main class="container">
+
+<section class="section" id="ecole">
+    <h2>À propos de notre école</h2>
+
+    <p>
+        L'École Kamu FIS est un établissement
+        d'enseignement primaire et secondaire
+        situé dans la ville de Mbujimayi,
+        commune de Kanshi, quartier Tshiatshiatshia.
+
+        Notre établissement a pour vocation
+        de contribuer à la formation intellectuelle,
+        morale et sociale des jeunes.
+    </p>
+</section>
+
+<section class="section">
+    <h2>Nos niveaux d'enseignement</h2>
+
+    <div class="cartes">
+
+        <div class="carte" id="primaire">
+            <h3>ENSEIGNEMENT PRIMAIRE</h3>
+            <p>
+                Formation de base, acquisition
+                des connaissances et développement
+                des compétences fondamentales.
+            </p>
+        </div>
+
+        <div class="carte" id="secondaire">
+            <h3>ENSEIGNEMENT SECONDAIRE</h3>
+            <p>
+                Formation générale et préparation
+                des élèves aux études supérieures
+                et à la vie professionnelle.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2>Nos options de formation</h2>
+
+    <div class="cartes">
+
+        <div class="carte">
+            <h3>INFORMATIQUE</h3>
+            <p>Formation aux technologies informatiques et numériques.</p>
+        </div>
+
+        <div class="carte">
+            <h3>PÉDAGOGIE GÉNÉRALE</h3>
+            <p>Formation générale et préparation à l'enseignement.</p>
+        </div>
+
+        <div class="carte">
+            <h3>COMMERCIALE</h3>
+            <p>Formation en commerce et gestion.</p>
+        </div>
+
+        <div class="carte">
+            <h3>MÉCANIQUE</h3>
+            <p>Formation technique et professionnelle en mécanique.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PRESENTATION DU FORMATEUR -->
+
+<section class="section formateur" id="formateur">
+
+    <h2>NOTRE FORMATEUR</h2>
+
+    <img src="formateur-kamu-fis.jpg"
+         alt="Photo du formateur de l'École Kamu FIS">
+
+    <h3>FORMATEUR DE L'ÉCOLE KAMU FIS</h3>
+
+    <p>
+        Un engagement pour une éducation de qualité,
+        la transmission des connaissances et
+        l'accompagnement des jeunes vers la réussite.
+    </p>
+
+</section>
+
+<section class="section">
+    <h2>Notre vision</h2>
+
+    <p>
+        Former des citoyens instruits,
+        disciplinés, responsables et capables
+        de contribuer au développement
+        de la République démocratique du Congo.
+    </p>
+</section>
+
+<section class="section" id="contact">
+    <h2>Nous contacter</h2>
+
+    <p><strong>Établissement :</strong> École Kamu FIS</p>
+    <p><strong>Ville :</strong> Mbujimayi</p>
+    <p><strong>Commune :</strong> Kanshi</p>
+    <p><strong>Quartier :</strong> Tshiatshiatshia</p>
+    <p><strong>Téléphone :</strong> À compléter</p>
+
+</section>
+
+</main>
+
+<footer>
+    <p><strong>ÉCOLE KAMU FIS</strong></p>
+    <p>Enseignement primaire et secondaire</p>
+    <p>Mbujimayi - Commune de Kanshi - RDC</p>
+    <p>Options : Informatique, Pédagogie générale,
+    Commerciale et Mécanique</p>
+    <p>© 2026 - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
